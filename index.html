@@ -104,7 +104,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;height:64px;display:flex;ali
 
 /* QUALIFICATIONS MATCH */
 .qmatch-grid{display:grid;grid-template-columns:1fr 1fr;gap:3px}
-.qm-card{background:var(--surface);border:1px solid var(--border);padding:32px;position:relative;overflow:hidden;opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease,border-color .3s}
+.qm-card{background:var(--surface);border:1px solid var(--border);padding:32px;position:relative;overflow:hidden;opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease,border-color .3s}.qm-card.vis{opacity:1;transform:translateY(0)}
 .qm-card.vis{opacity:1;transform:translateY(0)}.qm-card:hover{border-color:var(--gold)}
 .qm-icon{font-family:var(--chakra);font-size:32px;font-weight:700;color:var(--gold);margin-bottom:12px;opacity:.4}
 .qm-title{font-family:var(--chakra);font-size:16px;font-weight:600;color:var(--bright);margin-bottom:10px;letter-spacing:.5px}
@@ -124,7 +124,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;height:64px;display:flex;ali
 
 /* TECH PROJECTS */
 .proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
-.proj-card{background:var(--surface);border:1px solid var(--border);padding:32px;position:relative;overflow:hidden;opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease,background .3s}
+.proj-card{background:var(--surface);border:1px solid var(--border);padding:32px;position:relative;overflow:hidden;opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease,background .3s}.proj-card.vis{opacity:1;transform:translateY(0)}
 .proj-card.vis{opacity:1;transform:translateY(0)}.proj-card:hover{background:var(--panel)}
 .proj-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(to right,var(--gold),transparent);transform:scaleX(0);transform-origin:left;transition:transform .3s}.proj-card:hover::after{transform:scaleX(1)}
 .pc-num{font-family:var(--mono);font-size:10px;letter-spacing:2px;color:var(--muted);margin-bottom:16px}
@@ -205,7 +205,7 @@ footer{border-top:1px solid var(--border);padding:24px 56px;display:flex;justify
 <!-- QUICK SCAN IDENTITY STRIP -->
 <div style="background:var(--gold);padding:10px 56px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;position:relative;z-index:99">
   <div style="font-family:'Chakra Petch',sans-serif;font-size:11px;font-weight:700;letter-spacing:2px;color:#000;text-transform:uppercase">
-    Graph RAG · Production (Q3 2024) &nbsp;·&nbsp; Govt Infrastructure Recovery (15%→2% error) &nbsp;·&nbsp; Oxford ML Summer School &nbsp;·&nbsp; Harvard HPAIR &nbsp;·&nbsp; Published Research &nbsp;·&nbsp; UAE + KSA Live Systems
+    Graph RAG · Production (Q3 2024) &nbsp;·&nbsp; Govt Infrastructure Recovery (15%→2% error) &nbsp;·&nbsp; Oxford ML Summer School &nbsp;·&nbsp; Harvard HPAIR &nbsp;·&nbsp; McKinsey Forward &nbsp;·&nbsp; Published Research &nbsp;·&nbsp; UAE + KSA Live Systems
   </div>
   <div style="font-family:'Azeret Mono',monospace;font-size:9px;letter-spacing:2px;color:rgba(0,0,0,0.6);white-space:nowrap">AI SYSTEMS · AGENTIC · SOVEREIGN</div>
 </div>
@@ -361,7 +361,7 @@ footer{border-top:1px solid var(--border);padding:24px 56px;display:flex;justify
     <div class="qm-card">
       <div class="qm-icon">06</div>
       <div class="qm-title">Exposure to Commercial & Technical Professionals</div>
-      <div class="qm-body">Maura (MIT startup) — shipped agentic AI to real commercial users and measured product impact. Emdad — translated a 15%→2% error reduction into 300+ recovered user-hours/week. Reach Group — government SLA environments where downtime has institutional cost. Harvard HPAIR. Oxford ML. Commercial fluency developed in live environments, not case studies.</div>
+      <div class="qm-body">Maura (MIT startup) — shipped agentic AI to real commercial users and measured product impact. Emdad — translated a 15%→2% error reduction into 300+ recovered user-hours/week. Reach Group — government SLA environments where downtime has institutional cost. Harvard HPAIR. Oxford ML. <strong>McKinsey Forward Programme</strong> — competitive selection into McKinsey & Company's leadership and structured problem-solving curriculum. Commercial fluency developed in live environments, not case studies.</div>
     </div>
   </div>
 </div>
@@ -374,7 +374,7 @@ footer{border-top:1px solid var(--border);padding:24px 56px;display:flex;justify
     <div class="tli">
       <div class="tl-diamond"></div>
       <div class="tl-d">May 2025 – Present</div>
-      <div class="tl-r">Technical Staff Member — Field Operations & AI Systems</div>
+      <div class="tl-r">Technical Support & Systems Engineer</div>
       <div class="tl-c">Reach Group · Dubai, UAE</div>
       <div class="tl-p">Primary technical liaison for government-sector enterprise clients across UAE and Saudi Arabia. Built and managed operational dashboards integrating multiple enterprise databases. Delivered 7× system performance improvement and 40% reporting overhead reduction. Concurrent multi-country client management with zero missed commitments.</div>
       <div class="tl-tags"><span class="ttag">PYTHON</span><span class="ttag">DATA SYSTEMS</span><span class="ttag">GOVERNMENT CLIENTS</span><span class="ttag">UAE/KSA</span></div>
@@ -382,7 +382,7 @@ footer{border-top:1px solid var(--border);padding:24px 56px;display:flex;justify
     <div class="tli">
       <div class="tl-diamond"></div>
       <div class="tl-d">Oct 2025 – Present</div>
-      <div class="tl-r">Critical Systems Support Engineer</div>
+      <div class="tl-r">IT Support Engineer & Systems Analyst (Outsourced Contract)</div>
       <div class="tl-c">Emdad Human Resources Company · Riyadh, KSA (Remote)</div>
       <div class="tl-p">Deployed under outsourcing contract, reporting directly to the Saudi IT Project Lead. Inherited a live government system in active crisis — 500+ users, 15% error rate, zero handover documentation. Diagnosed root causes across application, infrastructure, and data layers. Restored system integrity to under 2% error rate in 6 weeks — recovering an estimated <strong>300+ user-hours of productivity per week</strong>. Produced full incident documentation eliminating future escalation dependency. This is what operating in mission-critical environments actually looks like.</div>
       <div class="tl-tags"><span class="ttag">CRITICAL SYSTEMS</span><span class="ttag">SOLO DELIVERY</span><span class="ttag">RESILIENCE</span></div>
@@ -390,7 +390,7 @@ footer{border-top:1px solid var(--border);padding:24px 56px;display:flex;justify
     <div class="tli">
       <div class="tl-diamond"></div>
       <div class="tl-d">Jun 2024 – Apr 2025</div>
-      <div class="tl-r">AI Systems Engineer Intern</div>
+      <div class="tl-r">AI Systems Engineer & Full-Stack Developer</div>
       <div class="tl-c">Maura (MIT-Founded Startup) · UAE (Hybrid)</div>
       <div class="tl-p">Architected and shipped the Graph RAG system powering Maura's autonomous meeting agent — Neo4j knowledge graphs, FAISS vector retrieval, LangChain orchestration — enabling the agent to join calls, extract commitments, and maintain persistent user context across work and life ecosystems. Shipped to production Q3 2024. Led the technical documentation effort, translating hard-won individual expertise into team-wide shared architecture knowledge — <strong>leadership through knowledge transfer</strong>. This is the ORYXLABS use case running in a commercial context.</div>
       <div class="tl-tags"><span class="ttag">GRAPH RAG</span><span class="ttag">LLM</span><span class="ttag">PRODUCTION AI</span><span class="ttag">MIT STARTUP</span></div>
@@ -398,7 +398,7 @@ footer{border-top:1px solid var(--border);padding:24px 56px;display:flex;justify
     <div class="tli">
       <div class="tl-diamond"></div>
       <div class="tl-d">2023 – 2024</div>
-      <div class="tl-r">Software Developer Intern / Engineer</div>
+      <div class="tl-r">iOS Developer &amp; Android Developer</div>
       <div class="tl-c">Chamberly AB (Sweden) · Variant Labs (USA) · Linumiz (Germany)</div>
       <div class="tl-p">Three international roles across three continents simultaneously. iOS with SwiftUI + ARKit + PoseNet ML (Sweden). Production app in US engineering team (California). Android BLE + NLP + NLU (Berlin). Built across cultures, languages, and technical stacks.</div>
       <div class="tl-tags"><span class="ttag">SWIFT</span><span class="ttag">ANDROID</span><span class="ttag">MULTI-COUNTRY</span><span class="ttag">CROSS-CULTURAL</span></div>
@@ -501,7 +501,7 @@ footer{border-top:1px solid var(--border);padding:24px 56px;display:flex;justify
     </div>
     <div class="sk-tile">
       <div class="sk-cat">Research & Academic</div>
-      <div class="sk-item">Oxford ML Summer School</div><div class="sk-item">NIT Trichy CV Research</div><div class="sk-item">NCM Mathematics</div><div class="sk-item">ICTS Astrophysics</div><div class="sk-item">Harvard PAIR</div>
+      <div class="sk-item">Oxford ML Summer School</div><div class="sk-item">NIT Trichy CV Research</div><div class="sk-item">NCM Mathematics</div><div class="sk-item">ICTS Astrophysics</div><div class="sk-item">Harvard HPAIR</div><div class="sk-item">McKinsey Forward</div>
     </div>
   </div>
 </div>
@@ -633,27 +633,54 @@ footer{border-top:1px solid var(--border);padding:24px 56px;display:flex;justify
   <div class="fn">GEORGE VARUGHESE</div>
   <div class="fc">© 2026 · EXIMIUS Graduate Specialist Application · EDGE Group, Abu Dhabi</div>
 </footer>
-
 <script>
-// ── CURSOR ──
-const cur=document.getElementById('cur'),trail=document.getElementById('trail');
-let mx=0,my=0,cx=0,cy=0;
-document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;trail.style.left=mx+'px';trail.style.top=my+'px'});
-(function move(){cx+=(mx-cx)*.1;cy+=(my-cy)*.1;cur.style.left=cx+'px';cur.style.top=cy+'px';requestAnimationFrame(move)})();
-document.querySelectorAll('a,button,.qm-card,.proj-card,.edge-card,.et-card').forEach(el=>{
-  el.addEventListener('mouseenter',()=>{cur.style.transform='translate(-50%,-50%) scale(2.2) rotate(45deg)';cur.style.borderColor='#fff'});
-  el.addEventListener('mouseleave',()=>{cur.style.transform='translate(-50%,-50%) scale(1) rotate(0deg)';cur.style.borderColor='var(--gold)'});
-});
-
-// ── SCROLL REVEAL ──
-const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('vis')})},{threshold:.12});
-document.querySelectorAll('.tli,.qm-card,.proj-card').forEach((el,i)=>{el.style.transitionDelay=(i*.06)+'s';obs.observe(el)});
-
-// ── SMOOTH NAV ──
-document.querySelectorAll('a[href^="#"]').forEach(a=>{
-  a.addEventListener('click',e=>{
-    const t=document.querySelector(a.getAttribute('href'));
-    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}
+(function() {
+  // ── CURSOR
+  var cur = document.getElementById('cur');
+  var trail = document.getElementById('trail');
+  var mx = 0, my = 0, cx = 0, cy = 0;
+  document.addEventListener('mousemove', function(e) {
+    mx = e.clientX; my = e.clientY;
+    trail.style.left = mx + 'px';
+    trail.style.top  = my + 'px';
   });
-});
+  (function moveCursor() {
+    cx += (mx - cx) * 0.1;
+    cy += (my - cy) * 0.1;
+    cur.style.left = cx + 'px';
+    cur.style.top  = cy + 'px';
+    requestAnimationFrame(moveCursor);
+  })();
+  document.querySelectorAll('a,button,.qm-card,.proj-card,.edge-card,.et-card').forEach(function(el) {
+    el.addEventListener('mouseenter', function() {
+      cur.style.transform  = 'translate(-50%,-50%) scale(2.2) rotate(45deg)';
+      cur.style.borderColor = '#fff';
+    });
+    el.addEventListener('mouseleave', function() {
+      cur.style.transform  = 'translate(-50%,-50%) scale(1) rotate(0deg)';
+      cur.style.borderColor = 'var(--gold)';
+    });
+  });
+
+  // ── SCROLL REVEAL
+  var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) entry.target.classList.add('vis');
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.tli,.qm-card,.proj-card').forEach(function(el, i) {
+    el.style.transitionDelay = (i * 0.06) + 's';
+    observer.observe(el);
+  });
+
+  // ── SMOOTH NAV
+  document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      var target = document.querySelector(a.getAttribute('href'));
+      if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    });
+  });
+})();
 </script>
+</body>
+</html>
